@@ -8,7 +8,7 @@ import streamlit as st
 
 from src.predict import load_model, predict_startup
 
-ROOT = Path(__file__).parent
+ROOT = Path(__file__).parent.parent
 st.set_page_config(page_title="AI Startup Co-Pilot", page_icon="🚀", layout="wide")
 
 STATUS_COLORS = {
